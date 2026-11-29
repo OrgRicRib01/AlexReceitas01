@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973591894,
+ "updatedAt": 1795973600742,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5287,7 +5287,7 @@
     {
      "name": "gema",
      "unit": "uni",
-     "qty": "5,000",
+     "qty": "4,000",
      "price": "0,27",
      "yield": "100"
     },
@@ -5304,6 +5304,13 @@
      "qty": "",
      "price": "6,47",
      "yield": "100"
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
     }
    ],
    "method": "",
@@ -5319,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973587652
+   "updatedAt": 1795973596511
   },
   "shopping/list": {
    "entries": [
