@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795964842856,
+ "updatedAt": 1795964934190,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -3781,7 +3781,7 @@
      "yield": ""
     }
    ],
-   "method": "",
+   "method": "Misturar os secos.\nMisturar as claras e a manteiga.\nColocar nas formas untadas com manteiga.\nColocar os frutos vermelhos.\nLevar ao forno a 180°C durante 15 minutos.",
    "notes": "",
    "conservation": "",
    "allergens": [
@@ -3797,7 +3797,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795542711981,
-   "updatedAt": 1795964838149
+   "updatedAt": 1795964929394
   },
   "sheets/mwuztwqkf1uv9ojx": {
    "name": "Austriecos de limão",
