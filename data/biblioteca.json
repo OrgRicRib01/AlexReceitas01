@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973610521,
+ "updatedAt": 1795973616555,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5308,8 +5308,8 @@
     {
      "name": "casca de limão",
      "unit": "kg",
-     "qty": "",
-     "price": "",
+     "qty": "0,002",
+     "price": "0",
      "yield": "100"
     }
    ],
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973606187
+   "updatedAt": 1795973612394
   },
   "shopping/list": {
    "entries": [
