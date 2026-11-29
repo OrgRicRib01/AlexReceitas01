@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973336004,
+ "updatedAt": 1795973345336,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5190,14 +5190,14 @@
     {
      "name": "Massa Folhada",
      "unit": "kg",
-     "qty": "250,000",
+     "qty": "",
      "price": "4,13",
      "yield": ""
     },
     {
      "name": "Chocolate negro 70%",
      "unit": "kg",
-     "qty": "0",
+     "qty": "0,100",
      "price": "19,90",
      "yield": ""
     },
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973334642
+   "updatedAt": 1795973341074
   },
   "shopping/list": {
    "entries": [
