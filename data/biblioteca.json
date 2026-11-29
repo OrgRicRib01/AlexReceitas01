@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973471950,
+ "updatedAt": 1795973479957,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5209,7 +5209,7 @@
      "yield": "100"
     }
    ],
-   "method": "Moldar a msaa folhada.\ncortar o chocolate em tiras.\n\nforno a 180ºc durante 10m",
+   "method": "Moldar a msaa folhada.\ncortar o chocolate em tiras.\npincelar um ovo por cima\nforno a 180ºc durante 10m",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973467672
+   "updatedAt": 1795973475736
   },
   "shopping/list": {
    "entries": [
