@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973423652,
+ "updatedAt": 1795973427846,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5184,7 +5184,7 @@
    "code": "FT-030",
    "family": "sobremesda",
    "doses": "1",
-   "prepTime": "",
+   "prepTime": "15",
    "cookTime": "",
    "ingredients": [
     {
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973419409
+   "updatedAt": 1795973423680
   },
   "shopping/list": {
    "entries": [
