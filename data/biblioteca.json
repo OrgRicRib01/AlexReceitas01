@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973557063,
+ "updatedAt": 1795973562901,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5306,11 +5306,11 @@
      "yield": "100"
     },
     {
-     "name": "",
-     "unit": "kg",
+     "name": "Leite meio-gordo",
+     "unit": "L",
      "qty": "",
-     "price": "",
-     "yield": ""
+     "price": "0,85",
+     "yield": "100"
     }
    ],
    "method": "fazer uma calda com a primeira medida de água e o açúcar até 105ºC.\nmisturar a farinha com as gemas e a segunda medida de água.\nverter a calda e misrurar.\npor fim adicionar a folha de gelatina.",
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973552871
+   "updatedAt": 1795973558629
   },
   "shopping/list": {
    "entries": [
