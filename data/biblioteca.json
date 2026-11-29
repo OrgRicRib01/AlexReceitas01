@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973549310,
+ "updatedAt": 1795973551914,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5278,13 +5278,6 @@
    "cookTime": " 25",
    "ingredients": [
     {
-     "name": "água",
-     "unit": "kg",
-     "qty": "0,200",
-     "price": "0",
-     "yield": "100"
-    },
-    {
      "name": "Açúcar branco",
      "unit": "kg",
      "qty": "0,125",
@@ -5326,7 +5319,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973547672
+   "updatedAt": 1795973550416
   },
   "shopping/list": {
    "entries": [
