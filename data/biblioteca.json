@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973363915,
+ "updatedAt": 1795973366575,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5190,7 +5190,7 @@
     {
      "name": "Massa Folhada",
      "unit": "kg",
-     "qty": "9999999999999",
+     "qty": "",
      "price": "4,13",
      "yield": ""
     },
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973362218
+   "updatedAt": 1795973364984
   },
   "shopping/list": {
    "entries": [
