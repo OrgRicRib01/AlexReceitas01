@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973326944,
+ "updatedAt": 1795973329975,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5195,7 +5195,7 @@
      "yield": ""
     },
     {
-     "name": "Choco",
+     "name": "Chocol",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973322777
+   "updatedAt": 1795973325809
   },
   "shopping/list": {
    "entries": [
