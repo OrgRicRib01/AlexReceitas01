@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973427846,
+ "updatedAt": 1795973434419,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5184,8 +5184,8 @@
    "code": "FT-030",
    "family": "sobremesda",
    "doses": "1",
-   "prepTime": "15",
-   "cookTime": "",
+   "prepTime": "15m",
+   "cookTime": "15m",
    "ingredients": [
     {
      "name": "Massa Folhada",
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973423680
+   "updatedAt": 1795973430177
   },
   "shopping/list": {
    "entries": [
