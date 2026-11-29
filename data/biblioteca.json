@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795972339471,
+ "updatedAt": 1795973313444,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5178,6 +5178,51 @@
    "photoUrl": null,
    "createdAt": 1795717845733,
    "updatedAt": 1795803239689
+  },
+  "sheets/mx244qenmohjyshi": {
+   "name": "Pain au chocolat",
+   "code": "FT-030",
+   "family": "",
+   "doses": "",
+   "prepTime": "",
+   "cookTime": "",
+   "ingredients": [
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    }
+   ],
+   "method": "",
+   "notes": "",
+   "conservation": "",
+   "allergens": [],
+   "status": "rascunho",
+   "source": "curso",
+   "sourceNote": "",
+   "tags": "",
+   "targetFc": 30,
+   "salePrice": "",
+   "photoId": null,
+   "photoUrl": null,
+   "createdAt": 1795973298864,
+   "updatedAt": 1795973309289
   },
   "shopping/list": {
    "entries": [
