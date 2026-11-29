@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973445207,
+ "updatedAt": 1795973449570,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5203,10 +5203,10 @@
     },
     {
      "name": "ovo",
-     "unit": "kg",
+     "unit": "un",
      "qty": "",
-     "price": "",
-     "yield": ""
+     "price": "6,00",
+     "yield": "100"
     }
    ],
    "method": "Moldar a msaa folhada.\ncortar o chocolate em tiras.\n<forno a 180ºc durante 10m",
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973441008
+   "updatedAt": 1795973445332
   },
   "shopping/list": {
    "entries": [
