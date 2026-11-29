@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973669899,
+ "updatedAt": 1795973677748,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5313,7 +5313,7 @@
      "yield": "100"
     }
    ],
-   "method": "Aquecer o leite com a casca de limão.\nNum recipiente separado adicionar a gema e o açúcar.\nUm amigo de mim?\nAdicionar um pouco do leite já quente.\nAdicionar o resto do leite quando ferver.\nVou lutar tudo para a panela do leite, para te engrossar.",
+   "method": "Aquecer o leite com a casca de limão.\nNum recipiente separado adicionar a gema e o açúcar.\nUm amigo de mim?\nAdicionar um pouco do leite já quente.\nAdicionar o resto do leite quando ferver.\nVou lutar tudo para a panela do leite, até engrossar.",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973665581
+   "updatedAt": 1795973676350
   },
   "shopping/list": {
    "entries": [
