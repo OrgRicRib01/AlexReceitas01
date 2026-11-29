@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973562901,
+ "updatedAt": 1795973566913,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5308,7 +5308,7 @@
     {
      "name": "Leite meio-gordo",
      "unit": "L",
-     "qty": "",
+     "qty": "500",
      "price": "0,85",
      "yield": "100"
     }
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973558629
+   "updatedAt": 1795973562584
   },
   "shopping/list": {
    "entries": [
