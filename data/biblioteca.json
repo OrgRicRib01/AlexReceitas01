@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973329975,
+ "updatedAt": 1795973336004,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5195,10 +5195,10 @@
      "yield": ""
     },
     {
-     "name": "Chocol",
+     "name": "Chocolate negro 70%",
      "unit": "kg",
-     "qty": "",
-     "price": "",
+     "qty": "0",
+     "price": "19,90",
      "yield": ""
     },
     {
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973325809
+   "updatedAt": 1795973334642
   },
   "shopping/list": {
    "entries": [
