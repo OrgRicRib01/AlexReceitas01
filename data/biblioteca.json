@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973648226,
+ "updatedAt": 1795973655605,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5313,7 +5313,7 @@
      "yield": "100"
     }
    ],
-   "method": "Aquecer o leite com a casca de limão.\nNum recipiente separado adicionar a gema e o açúcar.\nUm amigo de mim?",
+   "method": "Aquecer o leite com a casca de limão.\nNum recipiente separado adicionar a gema e o açúcar.\nUm amigo de mim?\nAdicionar um pouco do leite já quente.",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973644073
+   "updatedAt": 1795973651463
   },
   "shopping/list": {
    "entries": [
