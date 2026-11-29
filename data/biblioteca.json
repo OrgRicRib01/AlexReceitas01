@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973630651,
+ "updatedAt": 1795973633601,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5313,7 +5313,7 @@
      "yield": "100"
     }
    ],
-   "method": "Aquecer o leite.\nQual.",
+   "method": "",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973626304
+   "updatedAt": 1795973629456
   },
   "shopping/list": {
    "entries": [
