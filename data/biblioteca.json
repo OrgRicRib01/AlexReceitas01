@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795964934190,
+ "updatedAt": 1795972339471,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -2897,14 +2897,14 @@
    "updatedAt": 1793136228473
   },
   "settings/library": {
-   "owner": "Iris Antunes",
+   "owner": "Alexandre Ribeiro",
    "fields": [
     {
      "label": "Turma",
      "value": "CP2"
     }
    ],
-   "updatedAt": 1795536465100
+   "updatedAt": 1795972336411
   },
   "sheets/exemplo-creme-abobora": {
    "name": "Creme de abóbora com sementes tostadas (EXEMPLO)",
