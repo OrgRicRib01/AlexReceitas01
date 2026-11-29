@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973588388,
+ "updatedAt": 1795973591894,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5299,11 +5299,11 @@
      "yield": "100"
     },
     {
-     "name": "",
+     "name": "Amido de milho (maizena)",
      "unit": "kg",
      "qty": "",
-     "price": "",
-     "yield": ""
+     "price": "6,47",
+     "yield": "100"
     }
    ],
    "method": "",
@@ -5319,7 +5319,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973583623
+   "updatedAt": 1795973587652
   },
   "shopping/list": {
    "entries": [
