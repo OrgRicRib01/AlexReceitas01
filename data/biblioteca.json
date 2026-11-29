@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973571958,
+ "updatedAt": 1795973582398,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5299,21 +5299,21 @@
      "yield": "100"
     },
     {
-     "name": "manteiga",
-     "unit": "kg",
-     "qty": "0,016",
-     "price": "8,36",
-     "yield": "100"
-    },
-    {
      "name": "Leite meio-gordo",
      "unit": "L",
      "qty": "0,500",
      "price": "0,85",
      "yield": "100"
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
     }
    ],
-   "method": "fazer uma calda com a primeira medida de água e o açúcar até 105ºC.\nmisturar a farinha com as gemas e a segunda medida de água.\nverter a calda e misrurar.\npor fim adicionar a folha de gelatina.",
+   "method": "",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5326,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973567792
+   "updatedAt": 1795973578239
   },
   "shopping/list": {
    "entries": [
