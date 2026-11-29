@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973434419,
+ "updatedAt": 1795973445207,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5185,7 +5185,7 @@
    "family": "sobremesda",
    "doses": "1",
    "prepTime": "15m",
-   "cookTime": "15m",
+   "cookTime": "10m",
    "ingredients": [
     {
      "name": "Massa Folhada",
@@ -5202,7 +5202,7 @@
      "yield": ""
     },
     {
-     "name": "",
+     "name": "ovo",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973430177
+   "updatedAt": 1795973441008
   },
   "shopping/list": {
    "entries": [
