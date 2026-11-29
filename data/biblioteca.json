@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973412582,
+ "updatedAt": 1795973420730,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5182,8 +5182,8 @@
   "sheets/mx244qenmohjyshi": {
    "name": "Pain au chocolat",
    "code": "FT-030",
-   "family": "",
-   "doses": "",
+   "family": "sobremesda",
+   "doses": "1",
    "prepTime": "",
    "cookTime": "",
    "ingredients": [
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973408031
+   "updatedAt": 1795973419409
   },
   "shopping/list": {
    "entries": [
