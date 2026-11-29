@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973528381,
+ "updatedAt": 1795973538764,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5270,7 +5270,7 @@
    "updatedAt": 1795973495296
   },
   "sheets/mx249l53dgmsfj88": {
-   "name": "Creme de bola de berlim (cópia)",
+   "name": "creme de pasteleiro",
    "code": "FT-032",
    "family": "creme",
    "doses": "10+",
@@ -5340,7 +5340,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973525319
+   "updatedAt": 1795973534496
   },
   "shopping/list": {
    "entries": [
