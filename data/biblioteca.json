@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973389941,
+ "updatedAt": 1795973395020,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5209,7 +5209,7 @@
      "yield": ""
     }
    ],
-   "method": "Moldar a msaa folhada.\ncortar ",
+   "method": "Moldar a msaa folhada.\ncortar o chocolate em tiras",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5222,7 +5222,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973298864,
-   "updatedAt": 1795973385760
+   "updatedAt": 1795973390775
   },
   "shopping/list": {
    "entries": [
