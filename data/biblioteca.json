@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973551914,
+ "updatedAt": 1795973557063,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5304,6 +5304,13 @@
      "qty": "0,016",
      "price": "8,36",
      "yield": "100"
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
     }
    ],
    "method": "fazer uma calda com a primeira medida de água e o açúcar até 105ºC.\nmisturar a farinha com as gemas e a segunda medida de água.\nverter a calda e misrurar.\npor fim adicionar a folha de gelatina.",
@@ -5319,7 +5326,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795973525319,
-   "updatedAt": 1795973550416
+   "updatedAt": 1795973552871
   },
   "shopping/list": {
    "entries": [
