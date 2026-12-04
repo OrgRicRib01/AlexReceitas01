@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1795973707441,
+ "updatedAt": 1796425449347,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -27,7 +27,7 @@
     "date": "2026-09-08",
     "note": "vendida a granel"
    },
-   "updatedAt": 1793136218477
+   "updatedAt": 1796425441527
   },
   "ingredients/i-acucar-branco": {
    "name": "Açúcar branco",
@@ -44,7 +44,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136224836
+   "updatedAt": 1796425444301
   },
   "ingredients/i-acucar-em-po": {
    "name": "Açúcar em pó",
@@ -61,7 +61,7 @@
     "date": "2026-09-08",
     "note": "250 g"
    },
-   "updatedAt": 1793136224894
+   "updatedAt": 1796425444328
   },
   "ingredients/i-aguardente": {
    "name": "Aguardente",
@@ -78,7 +78,7 @@
     "date": "2026-09-08",
     "note": "70 cl"
    },
-   "updatedAt": 1793136228570
+   "updatedAt": 1796425446050
   },
   "ingredients/i-alecrim-fresco": {
    "name": "Alecrim fresco",
@@ -95,7 +95,7 @@
     "date": "2026-09-08",
     "note": "embalagem 23 g"
    },
-   "updatedAt": 1793136227845
+   "updatedAt": 1796425445667
   },
   "ingredients/i-alface": {
    "name": "Alface",
@@ -112,7 +112,7 @@
     "date": "2026-10-27",
     "note": "embalagem de 2 un"
    },
-   "updatedAt": 1793136218505
+   "updatedAt": 1796425441559
   },
   "ingredients/i-alheira": {
    "name": "Alheira",
@@ -129,7 +129,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136221919
+   "updatedAt": 1796425443071
   },
   "ingredients/i-alho-frances": {
    "name": "Alho-francês",
@@ -146,7 +146,7 @@
     "date": "2026-09-08",
     "note": "embalagem 400 g"
    },
-   "updatedAt": 1793136218603
+   "updatedAt": 1796425441599
   },
   "ingredients/i-amendoa": {
    "name": "Amêndoa",
@@ -163,7 +163,7 @@
     "date": "2026-09-08",
     "note": "150 g"
    },
-   "updatedAt": 1793136225959
+   "updatedAt": 1796425444827
   },
   "ingredients/i-amendoa-moida": {
    "name": "Amêndoa moída",
@@ -180,7 +180,7 @@
     "date": "2026-09-08",
     "note": "125 g"
    },
-   "updatedAt": 1793136226009
+   "updatedAt": 1796425444854
   },
   "ingredients/i-amendoins": {
    "name": "Amendoins",
@@ -197,7 +197,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136226207
+   "updatedAt": 1796425444891
   },
   "ingredients/i-amido-de-milho-maizena": {
    "name": "Amido de milho (maizena)",
@@ -214,7 +214,7 @@
     "date": "2026-09-08",
     "note": "400 g"
    },
-   "updatedAt": 1793136224740
+   "updatedAt": 1796425444269
   },
   "ingredients/i-ananas": {
    "name": "Ananás",
@@ -231,7 +231,7 @@
     "date": "2026-09-08",
     "note": "a granel"
    },
-   "updatedAt": 1793136219965
+   "updatedAt": 1796425442279
   },
   "ingredients/i-arroz-agulha": {
    "name": "Arroz agulha",
@@ -248,7 +248,7 @@
     "date": "2026-10-27",
     "note": "2 kg"
    },
-   "updatedAt": 1793136224225
+   "updatedAt": 1796425444048
   },
   "ingredients/i-arroz-arboreo": {
    "name": "Arroz arbóreo",
@@ -265,7 +265,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136224315
+   "updatedAt": 1796425444101
   },
   "ingredients/i-arroz-basmati-jasmim": {
    "name": "Arroz basmati / jasmim",
@@ -282,7 +282,7 @@
     "date": "2026-09-08",
     "note": "1 kg"
    },
-   "updatedAt": 1793136224358
+   "updatedAt": 1796425444111
   },
   "ingredients/i-arroz-carolino": {
    "name": "Arroz carolino",
@@ -299,7 +299,7 @@
     "date": "2026-09-08",
     "note": "1 kg"
    },
-   "updatedAt": 1793136224274
+   "updatedAt": 1796425444076
   },
   "ingredients/i-asas-de-frango": {
    "name": "Asas de frango",
@@ -316,7 +316,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136220653
+   "updatedAt": 1796425442548
   },
   "ingredients/i-atum-em-conserva": {
    "name": "Atum em conserva",
@@ -333,7 +333,7 @@
     "date": "2026-10-27",
     "note": "atum ao natural, 480 g"
    },
-   "updatedAt": 1793136223048
+   "updatedAt": 1796425443542
   },
   "ingredients/i-azeite": {
    "name": "Azeite",
@@ -359,7 +359,7 @@
     "date": "2026-10-27",
     "note": "1 L"
    },
-   "updatedAt": 1793136227271
+   "updatedAt": 1796425445394
   },
   "ingredients/i-azeitonas-pretas": {
    "name": "Azeitonas pretas",
@@ -376,7 +376,7 @@
     "date": "2026-09-08",
     "note": "210 g escorridas"
    },
-   "updatedAt": 1793136225917
+   "updatedAt": 1796425444797
   },
   "ingredients/i-bacalhau-desfiado-demolhado": {
    "name": "Bacalhau desfiado demolhado",
@@ -393,7 +393,7 @@
     "date": "2026-09-08",
     "note": "congelado, 500 g"
    },
-   "updatedAt": 1793136222354
+   "updatedAt": 1796425443218
   },
   "ingredients/i-bacalhau-em-postas-demolhado": {
    "name": "Bacalhau em postas demolhado",
@@ -410,7 +410,7 @@
     "date": "2026-09-08",
     "note": "congelado, 800 g"
    },
-   "updatedAt": 1793136222293
+   "updatedAt": 1796425443190
   },
   "ingredients/i-bacalhau-graudo-seco": {
    "name": "Bacalhau graúdo (seco)",
@@ -427,7 +427,7 @@
     "date": "2026-10-07",
     "note": ""
    },
-   "updatedAt": 1793136222195
+   "updatedAt": 1796425443160
   },
   "ingredients/i-bacon": {
    "name": "Bacon",
@@ -444,7 +444,7 @@
     "date": "2026-09-08",
     "note": "embalagem 200 g"
    },
-   "updatedAt": 1793136221661
+   "updatedAt": 1796425442959
   },
   "ingredients/i-banana": {
    "name": "Banana",
@@ -461,7 +461,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136220032
+   "updatedAt": 1796425442309
   },
   "ingredients/i-batata": {
    "name": "Batata",
@@ -478,7 +478,7 @@
     "date": "2026-10-27",
     "note": "saco 2 kg"
    },
-   "updatedAt": 1793136218670
+   "updatedAt": 1796425441633
   },
   "ingredients/i-batata-doce": {
    "name": "Batata-doce",
@@ -495,7 +495,7 @@
     "date": "2026-09-08",
     "note": "a granel"
    },
-   "updatedAt": 1793136218733
+   "updatedAt": 1796425441669
   },
   "ingredients/i-beringela": {
    "name": "Beringela",
@@ -512,7 +512,7 @@
     "date": "2026-09-08",
     "note": "embalagem 400 g"
    },
-   "updatedAt": 1793136218775
+   "updatedAt": 1796425441707
   },
   "ingredients/i-bife-de-peru": {
    "name": "Bife de peru",
@@ -529,7 +529,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136220956
+   "updatedAt": 1796425442630
   },
   "ingredients/i-bife-de-vaca": {
    "name": "Bife de vaca",
@@ -546,7 +546,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221438
+   "updatedAt": 1796425442852
   },
   "ingredients/i-bolacha-maria": {
    "name": "Bolacha Maria",
@@ -563,7 +563,7 @@
     "date": "2026-10-27",
     "note": "400 g"
    },
-   "updatedAt": 1793136226389
+   "updatedAt": 1796425444982
   },
   "ingredients/i-borrego-em-pedacos": {
    "name": "Borrego em pedaços",
@@ -580,7 +580,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221566
+   "updatedAt": 1796425442908
   },
   "ingredients/i-broa-de-milho": {
    "name": "Broa de milho",
@@ -597,7 +597,7 @@
     "date": "2026-09-08",
     "note": "800 g"
    },
-   "updatedAt": 1793136226614
+   "updatedAt": 1796425445048
   },
   "ingredients/i-brocolos": {
    "name": "Brócolos",
@@ -614,7 +614,7 @@
     "date": "2026-09-08",
     "note": "embalagem 450 g"
    },
-   "updatedAt": 1793136218853
+   "updatedAt": 1796425441740
   },
   "ingredients/i-cabrito-em-pedacos": {
    "name": "Cabrito em pedaços",
@@ -631,7 +631,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221612
+   "updatedAt": 1796425442933
   },
   "ingredients/i-cacau-em-po": {
    "name": "Cacau em pó",
@@ -648,7 +648,7 @@
     "date": "2026-09-08",
     "note": "125 g"
    },
-   "updatedAt": 1793136225321
+   "updatedAt": 1796425444519
   },
   "ingredients/i-cafe-moido": {
    "name": "Café moído",
@@ -665,7 +665,7 @@
     "date": "2026-10-27",
     "note": "250 g"
    },
-   "updatedAt": 1793136226654
+   "updatedAt": 1796425445074
   },
   "ingredients/i-caldo-de-carne-cubo": {
    "name": "Caldo de carne (cubo)",
@@ -682,7 +682,7 @@
     "date": "2026-09-08",
     "note": "embalagem 24 un"
    },
-   "updatedAt": 1793136226733
+   "updatedAt": 1796425445124
   },
   "ingredients/i-caldo-de-galinha-cubo": {
    "name": "Caldo de galinha (cubo)",
@@ -699,7 +699,7 @@
     "date": "2026-09-08",
     "note": "embalagem 24 un"
    },
-   "updatedAt": 1793136226694
+   "updatedAt": 1796425445099
   },
   "ingredients/i-caldo-de-legumes-cubo": {
    "name": "Caldo de legumes (cubo)",
@@ -716,7 +716,7 @@
     "date": "2026-09-08",
     "note": "embalagem 12 un"
    },
-   "updatedAt": 1793136226812
+   "updatedAt": 1796425445163
   },
   "ingredients/i-camarao-descascado": {
    "name": "Camarão descascado",
@@ -733,7 +733,7 @@
     "date": "2026-09-08",
     "note": "congelado, 200 g"
    },
-   "updatedAt": 1793136222956
+   "updatedAt": 1796425443476
   },
   "ingredients/i-canela-em-po": {
    "name": "Canela em pó",
@@ -750,7 +750,7 @@
     "date": "2026-09-08",
     "note": "100 g"
    },
-   "updatedAt": 1793136227939
+   "updatedAt": 1796425445717
   },
   "ingredients/i-carapau": {
    "name": "Carapau",
@@ -767,7 +767,7 @@
     "date": "2026-10-07",
     "note": "fresco"
    },
-   "updatedAt": 1793136222402
+   "updatedAt": 1796425443251
   },
   "ingredients/i-carcaca": {
    "name": "Carcaça",
@@ -784,7 +784,7 @@
     "date": "2026-10-27",
     "note": "embalagem 6 un"
    },
-   "updatedAt": 1793136226562
+   "updatedAt": 1796425445039
   },
   "ingredients/i-caril-em-po": {
    "name": "Caril em pó",
@@ -801,7 +801,7 @@
     "date": "2026-09-08",
     "note": "100 g"
    },
-   "updatedAt": 1793136228185
+   "updatedAt": 1796425445855
   },
   "ingredients/i-carne-de-novilho-para-cozer": {
    "name": "Carne de novilho para cozer",
@@ -818,7 +818,7 @@
     "date": "2026-10-07",
     "note": ""
    },
-   "updatedAt": 1793136221318
+   "updatedAt": 1796425442812
   },
   "ingredients/i-carne-picada-de-vaca": {
    "name": "Carne picada de vaca",
@@ -835,7 +835,7 @@
     "date": "2026-09-08",
     "note": "embalagem 500 g; as fontes divergem entre ≈10 e 16 €/kg — confirmar"
    },
-   "updatedAt": 1793136221359
+   "updatedAt": 1796425442838
   },
   "ingredients/i-cebola": {
    "name": "Cebola",
@@ -852,7 +852,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136218903
+   "updatedAt": 1796425441771
   },
   "ingredients/i-cebolinho-fresco": {
    "name": "Cebolinho fresco",
@@ -869,7 +869,7 @@
     "date": "2026-09-08",
     "note": "embalagem 30 g"
    },
-   "updatedAt": 1793136227679
+   "updatedAt": 1796425445612
   },
   "ingredients/i-cenoura": {
    "name": "Cenoura",
@@ -886,7 +886,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136218945
+   "updatedAt": 1796425441805
   },
   "ingredients/i-cerveja": {
    "name": "Cerveja",
@@ -903,7 +903,7 @@
     "date": "2026-09-08",
     "note": "33 cl"
    },
-   "updatedAt": 1793136228522
+   "updatedAt": 1796425446036
   },
   "ingredients/i-choco-limpo": {
    "name": "Choco limpo",
@@ -920,7 +920,7 @@
     "date": "2026-09-08",
     "note": "congelado, 800 g"
    },
-   "updatedAt": 1793136222909
+   "updatedAt": 1796425443447
   },
   "ingredients/i-chocolate-branco": {
    "name": "Chocolate Branco",
@@ -946,7 +946,7 @@
     "date": "2026-09-08",
     "note": "100 g"
    },
-   "updatedAt": 1793136225365
+   "updatedAt": 1796425444551
   },
   "ingredients/i-chourico-de-carne": {
    "name": "Chouriço de carne",
@@ -963,7 +963,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136221815
+   "updatedAt": 1796425443020
   },
   "ingredients/i-claras-de-ovo": {
    "name": "Claras de ovo",
@@ -980,7 +980,7 @@
     "date": "2026-09-08",
     "note": "1 kg"
    },
-   "updatedAt": 1793136223335
+   "updatedAt": 1796425443685
   },
   "ingredients/i-coco-ralado": {
    "name": "Coco ralado",
@@ -997,7 +997,7 @@
     "date": "2026-09-08",
     "note": "embalagem 200 g"
    },
-   "updatedAt": 1793136220445
+   "updatedAt": 1796425442479
   },
   "ingredients/i-coentros": {
    "name": "Coentros",
@@ -1014,7 +1014,7 @@
     "date": "2026-09-08",
     "note": "molho ≈ 50 g"
    },
-   "updatedAt": 1793136227574
+   "updatedAt": 1796425445551
   },
   "ingredients/i-cogumelos-frescos": {
    "name": "Cogumelos frescos",
@@ -1031,7 +1031,7 @@
     "date": "2026-09-08",
     "note": "embalagem 250 g"
    },
-   "updatedAt": 1793136218989
+   "updatedAt": 1796425441837
   },
   "ingredients/i-colorau-pimentao-doce": {
    "name": "Colorau (pimentão doce)",
@@ -1048,7 +1048,7 @@
     "date": "2026-09-08",
     "note": "50 g"
    },
-   "updatedAt": 1793136228030
+   "updatedAt": 1796425445795
   },
   "ingredients/i-cominhos": {
    "name": "Cominhos",
@@ -1065,7 +1065,7 @@
     "date": "2026-09-08",
     "note": "45 g"
    },
-   "updatedAt": 1793136227985
+   "updatedAt": 1796425445758
   },
   "ingredients/i-concentrado-de-tomate": {
    "name": "Concentrado de tomate",
@@ -1082,7 +1082,7 @@
     "date": "2026-09-08",
     "note": "140 g"
    },
-   "updatedAt": 1793136225623
+   "updatedAt": 1796425444672
   },
   "ingredients/i-corvina": {
    "name": "Corvina",
@@ -1099,7 +1099,7 @@
     "date": "2026-09-08",
     "note": "fresca, preço ao kg"
    },
-   "updatedAt": 1793136222694
+   "updatedAt": 1796425443382
   },
   "ingredients/i-costeletas-de-porco": {
    "name": "Costeletas de porco",
@@ -1116,7 +1116,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221130
+   "updatedAt": 1796425442717
   },
   "ingredients/i-couve-flor": {
    "name": "Couve-flor",
@@ -1133,7 +1133,7 @@
     "date": "2026-09-08",
     "note": "750 g"
    },
-   "updatedAt": 1793136219029
+   "updatedAt": 1796425441848
   },
   "ingredients/i-coxas-de-frango": {
    "name": "Coxas de frango",
@@ -1150,7 +1150,7 @@
     "date": "2026-09-08",
     "note": "1 kg"
    },
-   "updatedAt": 1793136220589
+   "updatedAt": 1796425442538
   },
   "ingredients/i-curgete": {
    "name": "Curgete",
@@ -1167,7 +1167,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg; 1 un ≈ 500 g"
    },
-   "updatedAt": 1793136219074
+   "updatedAt": 1796425441873
   },
   "ingredients/i-dourada": {
    "name": "Dourada",
@@ -1184,7 +1184,7 @@
     "date": "2026-09-08",
     "note": "fresca, preço ao kg"
    },
-   "updatedAt": 1793136222616
+   "updatedAt": 1796425443346
   },
   "ingredients/i-entrecosto-de-porco": {
    "name": "Entrecosto de porco",
@@ -1201,7 +1201,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221182
+   "updatedAt": 1796425442747
   },
   "ingredients/i-ervilhas-congeladas": {
    "name": "Ervilhas congeladas",
@@ -1218,7 +1218,7 @@
     "date": "2026-10-27",
     "note": "embalagem 750 g"
    },
-   "updatedAt": 1793136219280
+   "updatedAt": 1796425441952
   },
   "ingredients/i-espargos": {
    "name": "Espargos",
@@ -1235,7 +1235,7 @@
     "date": "2026-09-08",
     "note": "molho 250 g"
    },
-   "updatedAt": 1793136219163
+   "updatedAt": 1796425441911
   },
   "ingredients/i-esparguete": {
    "name": "Esparguete",
@@ -1252,7 +1252,7 @@
     "date": "2026-10-27",
     "note": "2 kg"
    },
-   "updatedAt": 1793136224449
+   "updatedAt": 1796425444137
   },
   "ingredients/i-espinafres-baby": {
    "name": "Espinafres baby",
@@ -1269,7 +1269,7 @@
     "date": "2026-09-08",
     "note": "embalagem 150 g"
    },
-   "updatedAt": 1793136219228
+   "updatedAt": 1796425441936
   },
   "ingredients/i-essencia-de-baunilha": {
    "name": "Essência de baunilha",
@@ -1286,7 +1286,7 @@
     "date": "2026-09-08",
     "note": "200 ml"
    },
-   "updatedAt": 1793136228317
+   "updatedAt": 1796425445944
   },
   "ingredients/i-farinha-de-amendoa": {
    "name": "Farinha de Amêndoa",
@@ -1312,7 +1312,7 @@
     "date": "2026-10-27",
     "note": "tipo 55, 1 kg"
    },
-   "updatedAt": 1793136224664
+   "updatedAt": 1796425444240
   },
   "ingredients/i-febras-de-porco": {
    "name": "Febras de porco",
@@ -1329,7 +1329,7 @@
     "date": "2026-09-08",
     "note": "1 kg"
    },
-   "updatedAt": 1793136221048
+   "updatedAt": 1796425442682
   },
   "ingredients/i-feijao-seco": {
    "name": "Feijão seco",
@@ -1346,7 +1346,7 @@
     "date": "2026-10-27",
     "note": "500 g"
    },
-   "updatedAt": 1793136225668
+   "updatedAt": 1796425444682
   },
   "ingredients/i-fermento-de-padeiro-seco": {
    "name": "Fermento de padeiro seco",
@@ -1363,7 +1363,7 @@
     "date": "2026-09-08",
     "note": "27,5 g"
    },
-   "updatedAt": 1793136225231
+   "updatedAt": 1796425444460
   },
   "ingredients/i-fermento-em-po": {
    "name": "Fermento em pó",
@@ -1380,7 +1380,7 @@
     "date": "2026-09-08",
     "note": "150 g"
    },
-   "updatedAt": 1793136225180
+   "updatedAt": 1796425444428
   },
   "ingredients/i-fiambre-fatiado": {
    "name": "Fiambre fatiado",
@@ -1397,7 +1397,7 @@
     "date": "2026-10-27",
     "note": "fiambre da perna, 200 g"
    },
-   "updatedAt": 1793136222017
+   "updatedAt": 1796425443108
   },
   "ingredients/i-filetes-de-pescada": {
    "name": "Filetes de pescada",
@@ -1414,7 +1414,7 @@
     "date": "2026-09-08",
     "note": "congelados, 1 kg"
    },
-   "updatedAt": 1793136222538
+   "updatedAt": 1796425443307
   },
   "ingredients/i-filetes-de-robalo": {
    "name": "Filetes de robalo",
@@ -1440,7 +1440,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136225503
+   "updatedAt": 1796425444608
   },
   "ingredients/i-frutos-vermelhos-congelados": {
    "name": "Frutos vermelhos congelados",
@@ -1457,7 +1457,7 @@
     "date": "2026-09-08",
     "note": "embalagem 450 g"
    },
-   "updatedAt": 1793136220347
+   "updatedAt": 1796425442448
   },
   "ingredients/i-galinha-inteira": {
    "name": "Galinha inteira",
@@ -1474,7 +1474,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136220704
+   "updatedAt": 1796425442573
   },
   "ingredients/i-gelatina-em-po": {
    "name": "Gelatina em pó",
@@ -1491,7 +1491,7 @@
     "date": "2026-09-08",
     "note": "31 g"
    },
-   "updatedAt": 1793136225277
+   "updatedAt": 1796425444489
   },
   "ingredients/i-gengibre-fresco": {
    "name": "Gengibre fresco",
@@ -1508,7 +1508,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136219374
+   "updatedAt": 1796425441987
   },
   "ingredients/i-grao-de-bico-seco": {
    "name": "Grão-de-bico seco",
@@ -1525,7 +1525,7 @@
     "date": "2026-10-27",
     "note": "500 g"
    },
-   "updatedAt": 1793136225713
+   "updatedAt": 1796425444706
   },
   "ingredients/i-grelos-de-nabo": {
    "name": "Grelos de nabo",
@@ -1542,7 +1542,7 @@
     "date": "2026-09-08",
     "note": "embalagem 700 g"
    },
-   "updatedAt": 1793136219427
+   "updatedAt": 1796425442012
   },
   "ingredients/i-iogurte-grego": {
    "name": "Iogurte grego",
@@ -1559,7 +1559,7 @@
     "date": "2026-09-08",
     "note": "4 × 125 g"
    },
-   "updatedAt": 1793136223474
+   "updatedAt": 1796425443725
   },
   "ingredients/i-iogurte-natural": {
    "name": "Iogurte natural",
@@ -1576,7 +1576,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136223377
+   "updatedAt": 1796425443695
   },
   "ingredients/i-ketchup": {
    "name": "Ketchup",
@@ -1593,7 +1593,7 @@
     "date": "2026-09-08",
     "note": "340 g"
    },
-   "updatedAt": 1793136226995
+   "updatedAt": 1796425445253
   },
   "ingredients/i-laranja": {
    "name": "Laranja",
@@ -1610,7 +1610,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136220078
+   "updatedAt": 1796425442337
   },
   "ingredients/i-leite-condensado": {
    "name": "Leite condensado",
@@ -1627,7 +1627,7 @@
     "date": "2026-09-08",
     "note": "397 g"
    },
-   "updatedAt": 1793136224003
+   "updatedAt": 1796425443976
   },
   "ingredients/i-leite-de-coco": {
    "name": "Leite de coco",
@@ -1644,7 +1644,7 @@
     "date": "2026-09-08",
     "note": "400 ml"
    },
-   "updatedAt": 1793136224144
+   "updatedAt": 1796425444038
   },
   "ingredients/i-leite-evaporado": {
    "name": "Leite evaporado",
@@ -1661,7 +1661,7 @@
     "date": "2026-09-08",
     "note": "410 g"
    },
-   "updatedAt": 1793136224087
+   "updatedAt": 1796425444009
   },
   "ingredients/i-leite-meio-gordo": {
    "name": "Leite meio-gordo",
@@ -1678,7 +1678,7 @@
     "date": "2026-10-27",
     "note": "UHT, embalagem 6 L"
    },
-   "updatedAt": 1793136223133
+   "updatedAt": 1796425443572
   },
   "ingredients/i-lentilhas-vermelhas": {
    "name": "Lentilhas vermelhas",
@@ -1695,7 +1695,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136225792
+   "updatedAt": 1796425444716
   },
   "ingredients/i-lima": {
    "name": "Lima",
@@ -1712,7 +1712,7 @@
     "date": "2026-09-08",
     "note": "embalagem 12 un"
    },
-   "updatedAt": 1793136220157
+   "updatedAt": 1796425442347
   },
   "ingredients/i-limao": {
    "name": "Limão",
@@ -1729,7 +1729,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg; 2 un ≈ 400 g"
    },
-   "updatedAt": 1793136220228
+   "updatedAt": 1796425442381
   },
   "ingredients/i-lombo-de-porco": {
    "name": "Lombo de porco",
@@ -1746,7 +1746,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136221004
+   "updatedAt": 1796425442657
   },
   "ingredients/i-lulas-limpas": {
    "name": "Lulas limpas",
@@ -1763,7 +1763,7 @@
     "date": "2026-09-08",
     "note": "400 g"
    },
-   "updatedAt": 1793136222831
+   "updatedAt": 1796425443437
   },
   "ingredients/i-maca": {
    "name": "Maçã",
@@ -1780,7 +1780,7 @@
     "date": "2026-10-27",
     "note": "maçã Gala, 1 kg"
    },
-   "updatedAt": 1793136220291
+   "updatedAt": 1796425442408
   },
   "ingredients/i-maionese": {
    "name": "Maionese",
@@ -1797,7 +1797,7 @@
     "date": "2026-09-08",
     "note": "470 g"
    },
-   "updatedAt": 1793136226949
+   "updatedAt": 1796425445225
   },
   "ingredients/i-malagueta-fresca": {
    "name": "Malagueta fresca",
@@ -1814,7 +1814,7 @@
     "date": "2026-09-08",
     "note": "embalagem 100 g"
    },
-   "updatedAt": 1793136219521
+   "updatedAt": 1796425442048
   },
   "ingredients/i-manjericao-fresco": {
    "name": "Manjericão fresco",
@@ -1831,7 +1831,7 @@
     "date": "2026-09-08",
     "note": "embalagem 25 g"
    },
-   "updatedAt": 1793136227618
+   "updatedAt": 1796425445581
   },
   "ingredients/i-manteiga": {
    "name": "Manteiga",
@@ -1848,7 +1848,7 @@
     "date": "2026-10-27",
     "note": "250 g"
    },
-   "updatedAt": 1793136223254
+   "updatedAt": 1796425443630
   },
   "ingredients/i-margarina": {
    "name": "Margarina",
@@ -1865,7 +1865,7 @@
     "date": "2026-09-08",
     "note": "250 g"
    },
-   "updatedAt": 1793136227351
+   "updatedAt": 1796425445454
   },
   "ingredients/i-massa-aletria": {
    "name": "Massa aletria",
@@ -1882,7 +1882,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136224586
+   "updatedAt": 1796425444204
   },
   "ingredients/i-massa-curta-penne-fusilli": {
    "name": "Massa curta (penne, fusilli)",
@@ -1899,7 +1899,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136224506
+   "updatedAt": 1796425444146
   },
   "ingredients/i-massa-de-lasanha": {
    "name": "Massa de lasanha",
@@ -1916,7 +1916,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136224549
+   "updatedAt": 1796425444176
   },
   "ingredients/i-massa-de-pimentao": {
    "name": "Massa de pimentão",
@@ -1933,7 +1933,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136227230
+   "updatedAt": 1796425445366
   },
   "ingredients/i-massa-folhada": {
    "name": "Massa folhada",
@@ -1950,7 +1950,7 @@
     "date": "2026-09-08",
     "note": "230 g"
    },
-   "updatedAt": 1793136224625
+   "updatedAt": 1796425444213
   },
   "ingredients/i-mel": {
    "name": "Mel",
@@ -1967,7 +1967,7 @@
     "date": "2026-09-08",
     "note": "300 g"
    },
-   "updatedAt": 1793136226331
+   "updatedAt": 1796425444949
   },
   "ingredients/i-mexilhao": {
    "name": "Mexilhão",
@@ -1984,7 +1984,7 @@
     "date": "2026-09-08",
     "note": "fresco, embalagem ≈ 1 kg"
    },
-   "updatedAt": 1793136223003
+   "updatedAt": 1796425443509
   },
   "ingredients/i-molho-de-soja": {
    "name": "Molho de soja",
@@ -2001,7 +2001,7 @@
     "date": "2026-09-08",
     "note": "200 ml"
    },
-   "updatedAt": 1793136227042
+   "updatedAt": 1796425445279
   },
   "ingredients/i-morcela": {
    "name": "Morcela",
@@ -2018,7 +2018,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136221868
+   "updatedAt": 1796425443048
   },
   "ingredients/i-mostarda": {
    "name": "Mostarda",
@@ -2035,7 +2035,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136226902
+   "updatedAt": 1796425445195
   },
   "ingredients/i-nabo": {
    "name": "Nabo",
@@ -2052,7 +2052,7 @@
     "date": "2026-09-08",
     "note": ""
    },
-   "updatedAt": 1793136219592
+   "updatedAt": 1796425442080
   },
   "ingredients/i-natas-para-culinaria": {
    "name": "Natas para culinária",
@@ -2069,7 +2069,7 @@
     "date": "2026-09-08",
     "note": "200 ml"
    },
-   "updatedAt": 1793136223194
+   "updatedAt": 1796425443603
   },
   "ingredients/i-oleo-alimentar": {
    "name": "Óleo alimentar",
@@ -2086,7 +2086,7 @@
     "date": "2026-10-27",
     "note": "100% vegetal, 1 L"
    },
-   "updatedAt": 1793136227310
+   "updatedAt": 1796425445425
   },
   "ingredients/i-oleo-de-coco": {
    "name": "Óleo de coco",
@@ -2103,7 +2103,7 @@
     "date": "2026-09-08",
     "note": "500 ml"
    },
-   "updatedAt": 1793136227435
+   "updatedAt": 1796425445491
   },
   "ingredients/i-oregaos-secos": {
    "name": "Orégãos secos",
@@ -2120,7 +2120,7 @@
     "date": "2026-09-08",
     "note": "30 g"
    },
-   "updatedAt": 1793136228232
+   "updatedAt": 1796425445887
   },
   "ingredients/i-ovos": {
    "name": "Ovos",
@@ -2137,7 +2137,7 @@
     "date": "2026-10-27",
     "note": "calibre M, dúzia"
    },
-   "updatedAt": 1793136223295
+   "updatedAt": 1796425443657
   },
   "ingredients/i-pa-de-porco": {
    "name": "Pá de porco",
@@ -2154,7 +2154,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221227
+   "updatedAt": 1796425442776
   },
   "ingredients/i-pao-de-forma": {
    "name": "Pão de forma",
@@ -2171,7 +2171,7 @@
     "date": "2026-10-27",
     "note": "700 g"
    },
-   "updatedAt": 1793136226491
+   "updatedAt": 1796425445011
   },
   "ingredients/i-pao-ralado": {
    "name": "Pão ralado",
@@ -2188,7 +2188,7 @@
     "date": "2026-09-08",
     "note": "240 g"
    },
-   "updatedAt": 1793136225445
+   "updatedAt": 1796425444580
   },
   "ingredients/i-paprika-fumada": {
    "name": "Paprika fumada",
@@ -2205,7 +2205,7 @@
     "date": "2026-09-08",
     "note": "35 g"
    },
-   "updatedAt": 1793136228107
+   "updatedAt": 1796425445827
   },
   "ingredients/i-pato-inteiro": {
    "name": "Pato inteiro",
@@ -2222,7 +2222,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg; 1 un ≈ 2,4 kg"
    },
-   "updatedAt": 1793136220865
+   "updatedAt": 1796425442601
   },
   "ingredients/i-peito-de-frango": {
    "name": "Peito de frango",
@@ -2239,7 +2239,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136220513
+   "updatedAt": 1796425442509
   },
   "ingredients/i-pescada": {
    "name": "Pescada",
@@ -2256,7 +2256,7 @@
     "date": "2026-10-27",
     "note": "congelada, 800 g"
    },
-   "updatedAt": 1793136222486
+   "updatedAt": 1796425443280
   },
   "ingredients/i-picanha-de-vaca": {
    "name": "Picanha de vaca",
@@ -2273,7 +2273,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221490
+   "updatedAt": 1796425442876
   },
   "ingredients/i-pimenta-preta-moida": {
    "name": "Pimenta preta moída",
@@ -2290,7 +2290,7 @@
     "date": "2026-09-08",
     "note": "50 g"
    },
-   "updatedAt": 1793136227895
+   "updatedAt": 1796425445691
   },
   "ingredients/i-pimento-verde": {
    "name": "Pimento verde",
@@ -2307,7 +2307,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg; 1 un ≈ 250 g"
    },
-   "updatedAt": 1793136219652
+   "updatedAt": 1796425442114
   },
   "ingredients/i-pimento-vermelho": {
    "name": "Pimento vermelho",
@@ -2324,7 +2324,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg; 1 un ≈ 300 g"
    },
-   "updatedAt": 1793136219698
+   "updatedAt": 1796425442140
   },
   "ingredients/i-pinhoes": {
    "name": "Pinhões",
@@ -2341,7 +2341,7 @@
     "date": "2026-09-08",
     "note": "50 g"
    },
-   "updatedAt": 1793136226113
+   "updatedAt": 1796425444864
   },
   "ingredients/i-piri-piri-seco": {
    "name": "Piri-piri seco",
@@ -2358,7 +2358,7 @@
     "date": "2026-09-08",
     "note": "41 g"
    },
-   "updatedAt": 1793136228274
+   "updatedAt": 1796425445910
   },
   "ingredients/i-polpa-de-tomate": {
    "name": "Polpa de tomate",
@@ -2375,7 +2375,7 @@
     "date": "2026-10-27",
     "note": "800 g"
    },
-   "updatedAt": 1793136225577
+   "updatedAt": 1796425444641
   },
   "ingredients/i-polvo": {
    "name": "Polvo",
@@ -2392,7 +2392,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136222774
+   "updatedAt": 1796425443411
   },
   "ingredients/i-presunto-fatiado": {
    "name": "Presunto fatiado",
@@ -2409,7 +2409,7 @@
     "date": "2026-09-08",
     "note": "embalagem 150 g"
    },
-   "updatedAt": 1793136221962
+   "updatedAt": 1796425443083
   },
   "ingredients/i-queijo-creme": {
    "name": "Queijo creme",
@@ -2426,7 +2426,7 @@
     "date": "2026-09-08",
     "note": "150 g"
    },
-   "updatedAt": 1793136223830
+   "updatedAt": 1796425443856
   },
   "ingredients/i-queijo-emmental": {
    "name": "Queijo emmental",
@@ -2443,7 +2443,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136223643
+   "updatedAt": 1796425443763
   },
   "ingredients/i-queijo-feta": {
    "name": "Queijo feta",
@@ -2460,7 +2460,7 @@
     "date": "2026-09-08",
     "note": "150 g"
    },
-   "updatedAt": 1793136223872
+   "updatedAt": 1796425443890
   },
   "ingredients/i-queijo-flamengo": {
    "name": "Queijo flamengo",
@@ -2477,7 +2477,7 @@
     "date": "2026-10-27",
     "note": "400 g"
    },
-   "updatedAt": 1793136223581
+   "updatedAt": 1796425443754
   },
   "ingredients/i-queijo-fresco": {
    "name": "Queijo fresco",
@@ -2494,7 +2494,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136223778
+   "updatedAt": 1796425443819
   },
   "ingredients/i-queijo-parmesao-ralado": {
    "name": "Queijo parmesão ralado",
@@ -2511,7 +2511,7 @@
     "date": "2026-09-08",
     "note": "60 g"
    },
-   "updatedAt": 1793136223689
+   "updatedAt": 1796425443791
   },
   "ingredients/i-quinoa": {
    "name": "Quinoa",
@@ -2528,7 +2528,7 @@
     "date": "2026-09-08",
     "note": "500 g"
    },
-   "updatedAt": 1793136225840
+   "updatedAt": 1796425444742
   },
   "ingredients/i-requeijao": {
    "name": "Requeijão",
@@ -2545,7 +2545,7 @@
     "date": "2026-09-08",
     "note": "260 g"
    },
-   "updatedAt": 1793136223914
+   "updatedAt": 1796425443920
   },
   "ingredients/i-ricotta": {
    "name": "Ricotta",
@@ -2562,7 +2562,7 @@
     "date": "2026-09-08",
     "note": "250 g"
    },
-   "updatedAt": 1793136223956
+   "updatedAt": 1796425443949
   },
   "ingredients/i-robalo": {
    "name": "Robalo",
@@ -2579,7 +2579,7 @@
     "date": "2026-09-08",
     "note": "fresco, preço ao kg"
    },
-   "updatedAt": 1793136222655
+   "updatedAt": 1796425443371
   },
   "ingredients/i-rucula": {
    "name": "Rúcula",
@@ -2596,7 +2596,7 @@
     "date": "2026-09-08",
     "note": "embalagem 100 g"
    },
-   "updatedAt": 1793136219741
+   "updatedAt": 1796425442166
   },
   "ingredients/i-sal": {
    "name": "Sal",
@@ -2622,7 +2622,7 @@
     "date": "2026-10-27",
     "note": "1 kg"
    },
-   "updatedAt": 1793136224953
+   "updatedAt": 1796425444359
   },
   "ingredients/i-sal-grosso": {
    "name": "Sal grosso",
@@ -2639,7 +2639,7 @@
     "date": "2026-09-08",
     "note": "1 kg"
    },
-   "updatedAt": 1793136225099
+   "updatedAt": 1796425444386
   },
   "ingredients/i-salmao-lombos": {
    "name": "Salmão (lombos)",
@@ -2656,7 +2656,7 @@
     "date": "2026-09-08",
     "note": "fresco, preço ao kg"
    },
-   "updatedAt": 1793136222577
+   "updatedAt": 1796425443335
   },
   "ingredients/i-salsa": {
    "name": "Salsa",
@@ -2673,7 +2673,7 @@
     "date": "2026-09-08",
     "note": "molho ≈ 50 g"
    },
-   "updatedAt": 1793136227526
+   "updatedAt": 1796425445520
   },
   "ingredients/i-salsichas-tipo-frankfurt": {
    "name": "Salsichas tipo Frankfurt",
@@ -2690,7 +2690,7 @@
     "date": "2026-09-08",
     "note": "embalagem 8 un"
    },
-   "updatedAt": 1793136222121
+   "updatedAt": 1796425443132
   },
   "ingredients/i-secretos-de-porco": {
    "name": "Secretos de porco",
@@ -2707,7 +2707,7 @@
     "date": "2026-09-08",
     "note": "preço ao kg"
    },
-   "updatedAt": 1793136221277
+   "updatedAt": 1796425442802
   },
   "ingredients/i-sementes-de-sesamo": {
    "name": "Sementes de sésamo",
@@ -2724,7 +2724,7 @@
     "date": "2026-09-08",
     "note": "200 g"
    },
-   "updatedAt": 1793136226271
+   "updatedAt": 1796425444916
   },
   "ingredients/i-tofu-firme": {
    "name": "Tofu firme",
@@ -2741,7 +2741,7 @@
     "date": "2026-09-08",
     "note": "400 g"
    },
-   "updatedAt": 1793136225879
+   "updatedAt": 1796425444767
   },
   "ingredients/i-tomate": {
    "name": "Tomate",
@@ -2758,7 +2758,7 @@
     "date": "2026-10-27",
     "note": "tomate redondo, 1 kg"
    },
-   "updatedAt": 1793136219786
+   "updatedAt": 1796425442194
   },
   "ingredients/i-tomate-cherry": {
    "name": "Tomate cherry",
@@ -2775,7 +2775,7 @@
     "date": "2026-09-08",
     "note": "embalagem 250 g"
    },
-   "updatedAt": 1793136219924
+   "updatedAt": 1796425442251
   },
   "ingredients/i-tomate-chucha": {
    "name": "Tomate chucha",
@@ -2792,7 +2792,7 @@
     "date": "2026-10-07",
     "note": ""
    },
-   "updatedAt": 1793136219868
+   "updatedAt": 1796425442223
   },
   "ingredients/i-tomilho-fresco": {
    "name": "Tomilho fresco",
@@ -2809,7 +2809,7 @@
     "date": "2026-09-08",
     "note": "embalagem 30 g"
    },
-   "updatedAt": 1793136227783
+   "updatedAt": 1796425445641
   },
   "ingredients/i-toucinho-fumado": {
    "name": "Toucinho fumado",
@@ -2826,7 +2826,7 @@
     "date": "2026-09-08",
     "note": "embalagem 200 g"
    },
-   "updatedAt": 1793136221752
+   "updatedAt": 1796425442991
   },
   "ingredients/i-vinagre-de-maca": {
    "name": "Vinagre de maçã",
@@ -2843,7 +2843,7 @@
     "date": "2026-09-08",
     "note": "500 ml"
    },
-   "updatedAt": 1793136227188
+   "updatedAt": 1796425445338
   },
   "ingredients/i-vinagre-de-vinho": {
    "name": "Vinagre de vinho",
@@ -2860,7 +2860,7 @@
     "date": "2026-09-08",
     "note": "1 L"
    },
-   "updatedAt": 1793136227132
+   "updatedAt": 1796425445310
   },
   "ingredients/i-vinho-branco": {
    "name": "Vinho branco",
@@ -2877,7 +2877,7 @@
     "date": "2026-09-08",
     "note": "garrafa 75 cl"
    },
-   "updatedAt": 1793136228400
+   "updatedAt": 1796425445975
   },
   "ingredients/i-vinho-tinto": {
    "name": "Vinho tinto",
@@ -2894,7 +2894,7 @@
     "date": "2026-09-08",
     "note": "garrafa 75 cl"
    },
-   "updatedAt": 1793136228473
+   "updatedAt": 1796425446007
   },
   "settings/library": {
    "owner": "Alexandre Ribeiro",
