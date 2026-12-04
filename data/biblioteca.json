@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796425449347,
+ "updatedAt": 1796425464173,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -3059,7 +3059,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0,005",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3108,7 +3108,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1793370165983,
-   "updatedAt": 1793370897746
+   "updatedAt": 1796425460569
   },
   "sheets/mvv2suh70iwfvlv5": {
    "name": "Leche de tigre ",
@@ -3320,14 +3320,14 @@
      "name": "ovos",
      "unit": "un",
      "qty": "0,050",
-     "price": "6",
+     "price": "0,30",
      "yield": "100"
     },
     {
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0,006",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3365,7 +3365,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795536483000,
-   "updatedAt": 1795544697465
+   "updatedAt": 1796425460603
   },
   "sheets/mwuxw130b8l99ljt": {
    "name": "Madalenas cobertas de Chocolate",
@@ -3400,7 +3400,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0.005",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3448,7 +3448,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795539551868,
-   "updatedAt": 1795542206205
+   "updatedAt": 1796425460630
   },
   "sheets/mwuypnzwyzylco57": {
    "name": "Petit de coco",
@@ -3560,7 +3560,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0,005",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3593,7 +3593,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795541702158,
-   "updatedAt": 1795803325122
+   "updatedAt": 1796425460662
   },
   "sheets/mwuzhk9h5j6n0853": {
    "name": "Bolinho de Cardamomo",
@@ -3649,7 +3649,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "",
-     "price": "14.00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3676,7 +3676,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795542236117,
-   "updatedAt": 1795803334521
+   "updatedAt": 1796425460693
   },
   "sheets/mwuzo9y5zlqvry8d": {
    "name": "Areias",
@@ -3818,7 +3818,7 @@
      "name": "Açúcar em pó",
      "unit": "kg",
      "qty": "0,060",
-     "price": "1,09",
+     "price": "4,20",
      "yield": "100"
     },
     {
@@ -3859,7 +3859,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795542812156,
-   "updatedAt": 1795543384547
+   "updatedAt": 1796425460501
   },
   "sheets/mwv03opq6z8e19da": {
    "name": "Queques de Cacau",
@@ -3887,7 +3887,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0.005",
-     "price": "14.00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3925,7 +3925,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795543268318,
-   "updatedAt": 1795803362691
+   "updatedAt": 1796425460727
   },
   "sheets/mwv06nb5migfbufe": {
    "name": "cookies red velvet",
@@ -3967,7 +3967,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0,008",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -3998,7 +3998,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795543406465,
-   "updatedAt": 1795543804800
+   "updatedAt": 1796425460760
   },
   "sheets/mwwjofq81p1q1s69": {
    "name": " Muffins De frutos vermelhos ",
@@ -4033,7 +4033,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0.001",
-     "price": "14.00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -4054,7 +4054,7 @@
      "name": "ovos",
      "unit": "un",
      "qty": "0.100",
-     "price": "6.00",
+     "price": "0,30",
      "yield": "100"
     }
    ],
@@ -4074,7 +4074,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795636615328,
-   "updatedAt": 1795803372611
+   "updatedAt": 1796425460790
   },
   "sheets/mwwk75cvrw76ayxf": {
    "name": "Bolo de Caramelo",
@@ -4123,7 +4123,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0.010",
-     "price": "14.00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -4147,7 +4147,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795637488351,
-   "updatedAt": 1795803574247
+   "updatedAt": 1796425460819
   },
   "sheets/mwwknfdbpbbpru7b": {
    "name": "Bolo de Cenoura",
@@ -4168,7 +4168,7 @@
      "name": "ovos",
      "unit": "un",
      "qty": "0.200",
-     "price": "6.00",
+     "price": "0,30",
      "yield": "100"
     },
     {
@@ -4182,7 +4182,7 @@
      "name": "Açúcar em pó",
      "unit": "kg",
      "qty": "0.400",
-     "price": "1.09",
+     "price": "4,20",
      "yield": "100"
     },
     {
@@ -4196,7 +4196,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0.015",
-     "price": "14.00",
+     "price": "8,60",
      "yield": "100"
     }
    ],
@@ -4216,7 +4216,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795638247823,
-   "updatedAt": 1795803398770
+   "updatedAt": 1796425460535
   },
   "sheets/mwwkq5b8v2c5zgxf": {
    "name": "Bolo de laranja ",
@@ -4251,7 +4251,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0.003",
-     "price": "14.00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -4292,7 +4292,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795638374756,
-   "updatedAt": 1795803225696
+   "updatedAt": 1796425460831
   },
   "sheets/mwxsd2u621zefrhg": {
    "name": "Pão de Ló ",
@@ -4334,7 +4334,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "0,005",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     }
    ],
@@ -4351,7 +4351,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795711668126,
-   "updatedAt": 1795803412835
+   "updatedAt": 1796425460862
   },
   "sheets/mwxsh40m76arqe9f": {
    "name": "Massa folhada inversa",
@@ -4764,7 +4764,7 @@
      "name": "ovos",
      "unit": "un",
      "qty": "0,002",
-     "price": "6,00",
+     "price": "0,30",
      "yield": "100"
     },
     {
@@ -4795,7 +4795,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795712914739,
-   "updatedAt": 1795803530489
+   "updatedAt": 1796425460921
   },
   "sheets/mwxt7pa3te32t76k": {
    "name": "Cobertura de coco",
@@ -5122,7 +5122,7 @@
      "name": "ovos",
      "unit": "un",
      "qty": "0,125",
-     "price": "6,00",
+     "price": "0,30",
      "yield": "100"
     },
     {
@@ -5143,7 +5143,7 @@
      "name": "Fermento em pó",
      "unit": "kg",
      "qty": "Q.b",
-     "price": "14,00",
+     "price": "8,60",
      "yield": "100"
     },
     {
@@ -5177,7 +5177,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1795717845733,
-   "updatedAt": 1795803239689
+   "updatedAt": 1796425460896
   },
   "sheets/mx244qenmohjyshi": {
    "name": "Pain au chocolat",
