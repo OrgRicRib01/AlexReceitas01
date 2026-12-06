@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572391430,
+ "updatedAt": 1796572425103,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5340,7 +5340,7 @@
      "name": "feijão verde",
      "unit": "kg",
      "qty": "",
-     "price": "",
+     "price": "5,78",
      "yield": ""
     },
     {
@@ -5371,7 +5371,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572387230
+   "updatedAt": 1796572420600
   },
   "shopping/list": {
    "entries": [
