@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796573040498,
+ "updatedAt": 1796573065813,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5375,7 +5375,7 @@
      "name": "Sal",
      "unit": "q.b.",
      "qty": "Q.B.",
-     "price": "",
+     "price": "0,75",
      "yield": "100"
     },
     {
@@ -5399,7 +5399,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796573036336
+   "updatedAt": 1796573061514
   },
   "shopping/list": {
    "entries": [
