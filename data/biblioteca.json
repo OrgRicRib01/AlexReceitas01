@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572364952,
+ "updatedAt": 1796572368820,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5365,13 +5365,13 @@
    "status": "rascunho",
    "source": "curso",
    "sourceNote": "",
-   "tags": "fritura",
+   "tags": "Fritura",
    "targetFc": 30,
    "salePrice": "",
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572360678
+   "updatedAt": 1796572364644
   },
   "shopping/list": {
    "entries": [
