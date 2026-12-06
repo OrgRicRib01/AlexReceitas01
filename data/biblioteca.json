@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796573103185,
+ "updatedAt": 1796573108486,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5386,7 +5386,7 @@
      "yield": "100"
     }
    ],
-   "method": "Cortar feijão é bringir.",
+   "method": "Cortar feijão é bringir.\nPreparar Palma.",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5399,7 +5399,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796573098991
+   "updatedAt": 1796573104324
   },
   "shopping/list": {
    "entries": [
