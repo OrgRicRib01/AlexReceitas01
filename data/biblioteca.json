@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572458699,
+ "updatedAt": 1796572462064,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5344,11 +5344,11 @@
      "yield": ""
     },
     {
-     "name": "farinha",
+     "name": "Farinha de trigo",
      "unit": "kg",
      "qty": "",
-     "price": "",
-     "yield": ""
+     "price": "0,69",
+     "yield": "100"
     },
     {
      "name": "",
@@ -5371,7 +5371,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572454162
+   "updatedAt": 1796572457702
   },
   "shopping/list": {
    "entries": [
