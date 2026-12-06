@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572850195,
+ "updatedAt": 1796572856303,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5360,7 +5360,7 @@
     {
      "name": "Cerveja",
      "unit": "L",
-     "qty": "",
+     "qty": "0,",
      "price": "1,94",
      "yield": ""
     }
@@ -5378,7 +5378,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572845882
+   "updatedAt": 1796572851535
   },
   "shopping/list": {
    "entries": [
