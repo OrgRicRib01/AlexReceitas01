@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572916286,
+ "updatedAt": 1796572925485,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5372,7 +5372,7 @@
      "yield": ""
     },
     {
-     "name": "",
+     "name": "oleo",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5392,7 +5392,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572912116
+   "updatedAt": 1796572921291
   },
   "shopping/list": {
    "entries": [
