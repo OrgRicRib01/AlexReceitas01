@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796425464173,
+ "updatedAt": 1796572287711,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5327,6 +5327,51 @@
    "photoUrl": null,
    "createdAt": 1795973525319,
    "updatedAt": 1795973703271
+  },
+  "sheets/mxc0qbdkqt10g4is": {
+   "name": "Peixinhos da horta",
+   "code": "FT-033",
+   "family": "",
+   "doses": "",
+   "prepTime": "",
+   "cookTime": "",
+   "ingredients": [
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    }
+   ],
+   "method": "",
+   "notes": "",
+   "conservation": "",
+   "allergens": [],
+   "status": "rascunho",
+   "source": "curso",
+   "sourceNote": "",
+   "tags": "",
+   "targetFc": 30,
+   "salePrice": "",
+   "photoId": null,
+   "photoUrl": null,
+   "createdAt": 1796572249112,
+   "updatedAt": 1796572283251
   },
   "shopping/list": {
    "entries": [
