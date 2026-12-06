@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572969751,
+ "updatedAt": 1796572977781,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5367,7 +5367,7 @@
     {
      "name": "Azeite virgem extra",
      "unit": "L",
-     "qty": "",
+     "qty": "0,015",
      "price": "6,12",
      "yield": ""
     },
@@ -5399,7 +5399,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572965495
+   "updatedAt": 1796572973465
   },
   "shopping/list": {
    "entries": [
