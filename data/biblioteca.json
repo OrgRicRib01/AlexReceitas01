@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796573108486,
+ "updatedAt": 1796573127203,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5386,7 +5386,7 @@
      "yield": "100"
     }
    ],
-   "method": "Cortar feijão é bringir.\nPreparar Palma.",
+   "method": "Cortar feijão é bringir.\nPreparar Palma.\nPassar o feijão pela palma e fritar de 170 a 180º 10 minutos.",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5399,7 +5399,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796573104324
+   "updatedAt": 1796573123009
   },
   "shopping/list": {
    "entries": [
