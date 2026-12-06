@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572319347,
+ "updatedAt": 1796572333850,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5334,7 +5334,7 @@
    "family": "Entrada",
    "doses": "1",
    "prepTime": "20min",
-   "cookTime": "10m",
+   "cookTime": "10min",
    "ingredients": [
     {
      "name": "",
@@ -5371,7 +5371,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572315134
+   "updatedAt": 1796572332366
   },
   "shopping/list": {
    "entries": [
