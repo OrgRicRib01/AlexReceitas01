@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572437089,
+ "updatedAt": 1796572458699,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5344,7 +5344,7 @@
      "yield": ""
     },
     {
-     "name": "",
+     "name": "farinha",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5371,7 +5371,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572432730
+   "updatedAt": 1796572454162
   },
   "shopping/list": {
    "entries": [
