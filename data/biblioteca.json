@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796572287711,
+ "updatedAt": 1796572294745,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5330,7 +5330,7 @@
   },
   "sheets/mxc0qbdkqt10g4is": {
    "name": "Peixinhos da horta",
-   "code": "FT-033",
+   "code": "FT-01",
    "family": "",
    "doses": "",
    "prepTime": "",
@@ -5371,7 +5371,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796572249112,
-   "updatedAt": 1796572283251
+   "updatedAt": 1796572290482
   },
   "shopping/list": {
    "entries": [
