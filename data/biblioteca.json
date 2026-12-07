@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659561367,
+ "updatedAt": 1796659567601,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5527,9 +5527,9 @@
     {
      "name": "temperos e pirí-pirí",
      "unit": "kg",
-     "qty": "",
-     "price": "",
-     "yield": ""
+     "qty": "Q.B.",
+     "price": "0",
+     "yield": "100"
     }
    ],
    "method": "",
@@ -5545,7 +5545,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659557004
+   "updatedAt": 1796659566119
   },
   "shopping/list": {
    "entries": [
