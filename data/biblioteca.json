@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659134294,
+ "updatedAt": 1796659141714,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5442,13 +5442,20 @@
      "unit": "kg",
      "qty": "0,015",
      "price": "19,80",
-     "yield": ""
+     "yield": "100"
     },
     {
      "name": "alho",
      "unit": "kg",
      "qty": "0,010",
      "price": "6,69",
+     "yield": "100"
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
      "yield": ""
     }
    ],
@@ -5465,7 +5472,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796659129845
+   "updatedAt": 1796659137408
   },
   "shopping/list": {
    "entries": [
