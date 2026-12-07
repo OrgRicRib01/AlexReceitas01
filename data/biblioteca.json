@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659340115,
+ "updatedAt": 1796659345105,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5485,7 +5485,7 @@
     {
      "name": "Choco limpo",
      "unit": "kg",
-     "qty": "",
+     "qty": "0,600",
      "price": "9,61",
      "yield": ""
     },
@@ -5517,7 +5517,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659335799
+   "updatedAt": 1796659340451
   },
   "shopping/list": {
    "entries": [
