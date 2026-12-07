@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796658973492,
+ "updatedAt": 1796658981889,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5426,9 +5426,16 @@
     {
      "name": "ovos",
      "unit": "un",
-     "qty": "",
+     "qty": "3,000",
      "price": "0,30",
      "yield": "100"
+    },
+    {
+     "name": "Cebola",
+     "unit": "kg",
+     "qty": "",
+     "price": "1,19",
+     "yield": "90"
     }
    ],
    "method": "",
@@ -5444,7 +5451,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796658969104
+   "updatedAt": 1796658977294
   },
   "shopping/list": {
    "entries": [
