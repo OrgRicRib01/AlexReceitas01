@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796658928286,
+ "updatedAt": 1796658933007,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5438,13 +5438,13 @@
    "status": "rascunho",
    "source": "curso",
    "sourceNote": "",
-   "tags": "",
+   "tags": "bacalhau",
    "targetFc": 30,
    "salePrice": "",
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796658924063
+   "updatedAt": 1796658928818
   },
   "shopping/list": {
    "entries": [
