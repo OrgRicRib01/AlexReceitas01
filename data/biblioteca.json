@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659335876,
+ "updatedAt": 1796659340115,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5483,10 +5483,10 @@
    "cookTime": "10 min",
    "ingredients": [
     {
-     "name": "Cho",
+     "name": "Choco limpo",
      "unit": "kg",
      "qty": "",
-     "price": "",
+     "price": "9,61",
      "yield": ""
     },
     {
@@ -5517,7 +5517,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659331586
+   "updatedAt": 1796659335799
   },
   "shopping/list": {
    "entries": [
