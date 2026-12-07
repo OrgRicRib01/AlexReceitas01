@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796658933007,
+ "updatedAt": 1796658936821,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5410,7 +5410,7 @@
    "cookTime": "10 min",
    "ingredients": [
     {
-     "name": "",
+     "name": "baca",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5444,7 +5444,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796658928818
+   "updatedAt": 1796658932614
   },
   "shopping/list": {
    "entries": [
