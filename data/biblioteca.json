@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659285736,
+ "updatedAt": 1796659295192,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5459,7 +5459,7 @@
      "yield": "100"
     }
    ],
-   "method": "Cozer bacalhau e as batatas separadamente e reservar passar as batatas no passe vite\nDesfiar bacalhau.\nMisturar ingredientes e temperar..\nadicionar os ovos um a um até a massa ficar homogénea.\nMoldar e fritar a 170-180ºc",
+   "method": "Cozer bacalhau e as batatas separadamente e reservar.\npassar as batatas no passe vite.\nDesfiar bacalhau.\nMisturar ingredientes e temperar..\nadicionar os ovos um a um até a massa ficar homogénea.\nMoldar e fritar a 170-180ºc",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5472,7 +5472,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796659281442
+   "updatedAt": 1796659290957
   },
   "shopping/list": {
    "entries": [
