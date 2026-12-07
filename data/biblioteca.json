@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659324868,
+ "updatedAt": 1796659328881,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5479,8 +5479,8 @@
    "code": "FT-03",
    "family": "Entrada",
    "doses": "1",
-   "prepTime": "",
-   "cookTime": "",
+   "prepTime": "20 min",
+   "cookTime": "10 min",
    "ingredients": [
     {
      "name": "",
@@ -5517,7 +5517,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659320645
+   "updatedAt": 1796659324662
   },
   "shopping/list": {
    "entries": [
