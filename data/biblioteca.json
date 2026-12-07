@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659460100,
+ "updatedAt": 1796659463803,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5507,7 +5507,7 @@
      "name": "louro",
      "unit": "folhas",
      "qty": "2,000",
-     "price": "1",
+     "price": "0,002",
      "yield": ""
     }
    ],
@@ -5524,7 +5524,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659455731
+   "updatedAt": 1796659459542
   },
   "shopping/list": {
    "entries": [
