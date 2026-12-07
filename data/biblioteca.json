@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659187240,
+ "updatedAt": 1796659193838,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5459,7 +5459,7 @@
      "yield": "100"
     }
    ],
-   "method": "Cozer bacalhau e as batatas separadamente e reservar passar as batatas no passe 20.\nDesfiar bacalhau.",
+   "method": "Cozer bacalhau e as batatas separadamente e reservar passar as batatas no passe 20.\nDesfiar bacalhau.\nMisturar ingredientes e temperar adicionar o ovo.",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5472,7 +5472,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796659182731
+   "updatedAt": 1796659189443
   },
   "shopping/list": {
    "entries": [
