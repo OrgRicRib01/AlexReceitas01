@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659389637,
+ "updatedAt": 1796659395816,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5499,7 +5499,7 @@
     {
      "name": "sumo limão",
      "unit": "kg",
-     "qty": "Q.B.",
+     "qty": "",
      "price": "",
      "yield": "100"
     },
@@ -5524,7 +5524,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659385284
+   "updatedAt": 1796659391592
   },
   "shopping/list": {
    "entries": [
