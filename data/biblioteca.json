@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659039242,
+ "updatedAt": 1796659045210,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5441,7 +5441,7 @@
      "name": "Salsa",
      "unit": "molho",
      "qty": "",
-     "price": "0,99",
+     "price": "1,19",
      "yield": ""
     }
    ],
@@ -5458,7 +5458,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796659034673
+   "updatedAt": 1796659040867
   },
   "shopping/list": {
    "entries": [
