@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659298957,
+ "updatedAt": 1796659324868,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5473,6 +5473,51 @@
    "photoUrl": null,
    "createdAt": 1796658902775,
    "updatedAt": 1796659294412
+  },
+  "sheets/mxdgk36zhofi79ff": {
+   "name": "Choco Frito",
+   "code": "FT-03",
+   "family": "Entrada",
+   "doses": "1",
+   "prepTime": "",
+   "cookTime": "",
+   "ingredients": [
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    },
+    {
+     "name": "",
+     "unit": "kg",
+     "qty": "",
+     "price": "",
+     "yield": ""
+    }
+   ],
+   "method": "",
+   "notes": "",
+   "conservation": "",
+   "allergens": [],
+   "status": "rascunho",
+   "source": "curso",
+   "sourceNote": "",
+   "tags": "",
+   "targetFc": 30,
+   "salePrice": "",
+   "photoId": null,
+   "photoUrl": null,
+   "createdAt": 1796659298603,
+   "updatedAt": 1796659320645
   },
   "shopping/list": {
    "entries": [
