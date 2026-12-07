@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796658967190,
+ "updatedAt": 1796658970369,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5424,10 +5424,10 @@
      "yield": "100"
     },
     {
-     "name": "",
-     "unit": "kg",
+     "name": "ovos",
+     "unit": "un",
      "qty": "",
-     "price": "",
+     "price": "0,30",
      "yield": "100"
     }
    ],
@@ -5444,7 +5444,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796658962717
+   "updatedAt": 1796658969104
   },
   "shopping/list": {
    "entries": [
