@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659597921,
+ "updatedAt": 1796659608124,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5532,7 +5532,7 @@
      "yield": "100"
     }
    ],
-   "method": "Cortar o choco em Tiras.\nMarinar uma duas horas.\nNo Louro limão sal e pimenta.",
+   "method": "Cortar o choco em Tiras.\nMarinar uma duas horas.No Louro limão sal e pimenta.\nPanar pelas Farinhas e fritar a 180º.",
    "notes": "",
    "conservation": "",
    "allergens": [],
@@ -5545,7 +5545,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659593570
+   "updatedAt": 1796659606813
   },
   "shopping/list": {
    "entries": [
