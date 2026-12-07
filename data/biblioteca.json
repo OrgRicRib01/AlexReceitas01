@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659546159,
+ "updatedAt": 1796659551412,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5525,7 +5525,7 @@
      "yield": "100"
     },
     {
-     "name": "tempero",
+     "name": "temperos e pi",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5545,7 +5545,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659541773
+   "updatedAt": 1796659547033
   },
   "shopping/list": {
    "entries": [
