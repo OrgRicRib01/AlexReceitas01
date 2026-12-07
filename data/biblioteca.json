@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796659328881,
+ "updatedAt": 1796659335876,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5483,7 +5483,7 @@
    "cookTime": "10 min",
    "ingredients": [
     {
-     "name": "",
+     "name": "Cho",
      "unit": "kg",
      "qty": "",
      "price": "",
@@ -5517,7 +5517,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796659298603,
-   "updatedAt": 1796659324662
+   "updatedAt": 1796659331586
   },
   "shopping/list": {
    "entries": [
