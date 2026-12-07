@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796658957701,
+ "updatedAt": 1796658967190,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5419,7 +5419,7 @@
     {
      "name": "Batata",
      "unit": "kg",
-     "qty": "",
+     "qty": "0,500",
      "price": "1,17",
      "yield": "100"
     },
@@ -5444,7 +5444,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796658955418
+   "updatedAt": 1796658962717
   },
   "shopping/list": {
    "entries": [
