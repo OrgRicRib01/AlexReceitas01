@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796658911921,
+ "updatedAt": 1796658916903,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5403,8 +5403,8 @@
   },
   "sheets/mxdgblrrx0lpg3kr": {
    "name": "Pasteis de bacalhau",
-   "code": "FT-033",
-   "family": "",
+   "code": "FT-02",
+   "family": "Entrada",
    "doses": "",
    "prepTime": "",
    "cookTime": "",
@@ -5444,7 +5444,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796658902775,
-   "updatedAt": 1796658910622
+   "updatedAt": 1796658915316
   },
   "shopping/list": {
    "entries": [
