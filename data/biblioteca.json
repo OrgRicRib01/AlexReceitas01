@@ -1,7 +1,7 @@
 {
  "format": "fichas-tecnicas-store",
  "version": 1,
- "updatedAt": 1796747978294,
+ "updatedAt": 1796749957069,
  "docs": {
   "ingredients/i-abacate": {
    "name": "Abacate",
@@ -5548,7 +5548,7 @@
    "updatedAt": 1796659612893
   },
   "sheets/mxexaz6pdenlahwk": {
-   "name": "pataniscas de bacalhau",
+   "name": "pataniscas de bacalha",
    "code": "FT-033",
    "family": "",
    "doses": "",
@@ -5590,7 +5590,7 @@
    "photoId": null,
    "photoUrl": null,
    "createdAt": 1796747893154,
-   "updatedAt": 1796747975195
+   "updatedAt": 1796748719729
   },
   "shopping/list": {
    "entries": [
